@@ -1,0 +1,3 @@
+# ConsumerBag
+
+Static site template.
